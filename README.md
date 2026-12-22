@@ -17,6 +17,8 @@ Analisis dan visualisasi dataset film IMDb menggunakan **Pandas, NumPy, Matplotl
 - **Sumber:** [IMDb Movie Ratings Dataset - Kaggle](https://www.kaggle.com/datasets/thedevastator/imdb-movie-ratings-dataset)
 - **Ukuran awal:** 5.043 baris dan 15 kolom
 - **Lisensi:** Other (specified in description)
+- **Deskripsi:** Dataset ini berisi informasi tentang film, termasuk judul, tahun rilis, durasi, genre, negara produksi, bahasa, sutradara, jumlah voter dan ulasan pengguna, serta skor IMDb.
+- **Laporan**: [docs/388_433_Modul5_Laporan.pdf](docs/388_433_Modul5_Laporan.pdf)
 
 Kolom utama yang digunakan:
 
