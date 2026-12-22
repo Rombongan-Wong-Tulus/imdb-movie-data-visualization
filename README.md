@@ -1,2 +1,1 @@
 # imdb-movie-data-visualization
-
