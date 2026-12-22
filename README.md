@@ -9,7 +9,7 @@ Analisis dan visualisasi dataset film IMDb menggunakan **Pandas, NumPy, Matplotl
 | Nama | NIM |
 |---|---|
 | Rico Shandika Jovial Agista | 202410370110433 |
-| M. Akbar Noviandi | 202410370110388 |
+| Mohamad Akbar Noviandi | 202410370110388 |
 
 ## Dataset
 
